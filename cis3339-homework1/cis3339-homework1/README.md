@@ -1,5 +1,19 @@
 # CIS 3339 Homework 1: Vue 3 and MongoDB Migration
 
+## Completed Application: Install and Run
+
+Make sure MongoDB Community Edition is running locally.
+
+```bash
+npm install
+npm run build
+npm start
+```
+
+Open `http://localhost:3000` in a browser. MongoDB collections and indexes are created automatically during server startup and first use. The submitted `.env` uses the local database `mongodb://127.0.0.1:27017/cis3339_homework1`.
+
+For development, run `npm run dev` to start the Express API and Vite development server together.
+
 ## Assignment Overview
 
 In this assignment, you will migrate the provided Student Management System into a modern full-stack enterprise application.
